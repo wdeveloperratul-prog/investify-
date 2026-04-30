@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Investment</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f4f6f8;
+    }
+    header {
+      background: #1e88e5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ddd;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Smart Investment</h1>
+  <p>Learn & Grow Your Money</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>📊 Investment Tips</h2>
+    <p>Always invest in diversified assets to reduce risk.</p>
+  </div>
+
+  <div class="card">
+    <h2>💰 Stock Market</h2>
+    <p>Learn before you invest in shares and stocks.</p>
+  </div>
+
+  <div class="card">
+    <h2>📈 Wealth Growth</h2>
+    <p>Long term investment gives better profit than short term trading.</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Smart Investment Website
+</footer>
+
+</body>
+</html>
